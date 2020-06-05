@@ -49,7 +49,7 @@ To track some necessary alterations please refer to i.e.:
 ## Start Anaconda Terminal (Powershell Prompt)
 + Run from Menu Start / Anaconda (Windows key and type: *Anaconda Powershell Prompt*) or
 + Run from Anaconda Navigator -> Environments -> base(root) -> click on green arrow with LMB -> Open Terminal
-![Navigator Open terminal](_img/Anaconda-open-terminal.PNG)
+![Navigator Open terminal](https://github.com/enhamer/enhamer/wiki/Install/_img/Anaconda-open-terminal.PNG)
 
 ## Update Anaconda 
 You can omit this step if you follow fresh anaconda install
@@ -73,7 +73,7 @@ where:
 + *H:\env\\* is your local path to the new environment. Use any available disk location or sub-folder
 + *enhamer_env* is a name for your environment
 
-![Example New Environment Create](_img/new_enhamer_env.PNG)
+![Example New Environment Create](https://github.com/enhamer/enhamer/wiki/Install/_img/new_enhamer_env.PNG)
 
 
 ## Activate Environment
@@ -92,7 +92,7 @@ cd H:\X_SW\ENHAMER\_REL_PBL
 ```
 
 This will be reflected as path change visible in command prompt (red marking)
-![Dir Change](_img/dir_change.PNG)
+![Dir Change](https://github.com/enhamer/enhamer/wiki/Install/_img/dir_change.PNG)
 
     
 ## Clone ENHAMER repo from github   
@@ -115,16 +115,16 @@ cd enhamer
 pip install -r requirements.txt
 ```
 Successful installation will be reflected in terminal with prompt similar to the one shown below
-![Requirements installation success](_img/install-success-requirements_2.PNG)
+![Requirements installation success](https://github.com/enhamer/enhamer/wiki/Install/_img/install-success-requirements_2.PNG)
 
 
 ## Install Spyder IDE
 
 + Open Anaconda Navigator, change environment to *enhamer_env* 
-![Navigator Env change](_img/Anaconda-change-env.PNG)
+![Navigator Env change](https://github.com/enhamer/enhamer/wiki/Install/_img/Anaconda-change-env.PNG)
 
 + Install Spyder IDE
-![Install Spyder IDE](_img/Anaconda-Spyder-install.PNG)
+![Install Spyder IDE](https://github.com/enhamer/enhamer/wiki/Install/_img/Anaconda-Spyder-install.PNG)
 
 
 
@@ -146,16 +146,16 @@ You can check for VISA backend installation with Windows command prompt (hit Win
 python -m visa info
 ```
 This shut result in similar output:
-![VISA version check](_img/check-visa-ver.PNG)
+![VISA version check](https://github.com/enhamer/enhamer/wiki/Install/_img/check-visa-ver.PNG)
 
 If no VISA installation is found in your system you can download and follow the instruction for [Keysight Connection Expert](https://www.keysight.com/en/pd-1985909/io-libraries-suite)
 
 
 After successful installation and connection of the device you should be able to see it in the 'My Instruments' list as shown in the example below
-![Keysight Connection Expert](_img/Keysight_connection.PNG)
+![Keysight Connection Expert](https://github.com/enhamer/enhamer/wiki/Install/_img/Keysight_connection.PNG)
 
 You can check the communication with a device by launching **Interactive IO** and click on *Send&Read* button
-![IDN? chceck](_img/Keysight_connection_IDN.PNG) 
+![IDN? chceck](https://github.com/enhamer/enhamer/wiki/Install/_img/Keysight_connection_IDN.PNG) 
 
 
 If everything works fine, copy the VISA address of your device. You will need it to run the *Test Script* in the next step.

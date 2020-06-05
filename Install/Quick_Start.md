@@ -34,11 +34,11 @@ Launch Spyder IDE. For easier use I'd recommend working with ENHAMER scripts org
 
 + Open *Project* menu from Menu bar -> *New Project*
 
-![Spyder IDE- New Project](_img/Spyder-newProject.PNG)
+![Spyder IDE- New Project](https://github.com/enhamer/enhamer/wiki/Install/_img/Spyder-newProject.PNG)
 
 + Select *Location* as an *Existing directory* for the path where ENHAMER repo was previously cloned (downloaded) i.e. *H:\X_SW\ENHAMER\_REL_PBL*
 
-![Spyder IDE- New Project](_img/Spyder-newProject_path.PNG)
+![Spyder IDE- New Project](https://github.com/enhamer/enhamer/wiki/Install/_img/Spyder-newProject_path.PNG)
 
 # Edit Instrument VISA Address
 In Project View (left side panel) navigate to *Instrumentation -> TestQuickStart* sub-folder
@@ -51,7 +51,7 @@ TestInstrument.py
 + Change **VISA_ADDRESS** to the one copied previously from **Keysight Connection Expert** 
 i.e. *USB0::0x2A8D::0x0396::CN59047589::0::INSTR*
 
-![Spyder edit TestInstrument](_img/Spyder-edit_TestInstr.PNG)
+![Spyder edit TestInstrument](https://github.com/enhamer/enhamer/wiki/Install/_img/Spyder-edit_TestInstr.PNG)
 
 
 # Run Test Script
@@ -63,7 +63,7 @@ If this goes smoothly with no errors, you should see the console output similar 
 
 > Note, the identity of your device should be a name, make and model of your instrument and this should be identical to the value you received previously from [Keysight **Interactive IO**](Quick_Start.md).
 
-![Spyder Test communication](_img/Spyder-edit_Test-IDN.PNG)
+![Spyder Test communication](https://github.com/enhamer/enhamer/wiki/Install/_img/Spyder-edit_Test-IDN.PNG)
 
 
 
