@@ -43,7 +43,7 @@ ENHAMER is purely python and has minimal dependencies.
 
 Procedure described below is tailored for Windows 10. Commands and some steps might differ for Mac and Linux users.
 To track some necessary alterations please refer to i.e.: 
-- https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/
+- [link](https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)
 
 
 ## Start Anaconda Terminal (Powershell Prompt)
@@ -135,30 +135,30 @@ Now you're ready to connect your instrumentation such as oscilloscope, signal ge
 Follow the instruction manual delivered with your device by its vendor.
 
 ENHAMER uses [pyVisa](https://pyvisa.readthedocs.io/) for communication with instrumentation, this requires a VISA backend; for more details please refer to [pyVisa documentation](https://pyvisa.readthedocs.io/en/latest/introduction/getting.html).
-VISA backend implementation can be sourced from different vendors such as National Instruments (NI) or Keysight
+VISA backend implementation can be sourced from different vendors such as National Instruments (NI) or Keysight.
 
 + Detailed guides for NI-Visa installation are described [here](https://pyvisa.readthedocs.io/en/1.8/getting_nivisa.html#getting-nivisa).
 
-In the below guide and as testing backend for ENHAMER development the Keysight implementation of VISA was used.
+In the below guide and as testing backend for ENHAMER development the Keysight's implementation of VISA is used.
 
 You can check for VISA backend installation with Windows command prompt (hit Windows key and type: cmd; Alternatively use *Anaconda Powershell Prompt*), then in prompt:
 ```bash
 python -m visa info
 ```
-This shut result in similar output:
+This should result in similar output:
 ![VISA version check](https://github.com/enhamer/enhamer/wiki/Install/_img/check-visa-ver.PNG)
 
-If no VISA installation is found in your system you can download and follow the instruction for [Keysight Connection Expert](https://www.keysight.com/en/pd-1985909/io-libraries-suite)
+If no VISA installation is found in your system you can download and follow the instruction for [Keysight Connection Expert](https://www.keysight.com/en/pd-1985909/io-libraries-suite).
 
 
-After successful installation and connection of the device you should be able to see it in the 'My Instruments' list as shown in the example below
-![Keysight Connection Expert](https://github.com/enhamer/enhamer/wiki/Install/_img/Keysight_connection.PNG)
+After successful installation and connection of the device you should be able to see it in the '*My Instruments*' list as shown in the example below
+![Keysight Connection Expert](https://github.com/enhamer/enhamer/wiki/Install/_img/Keysight_connection.PNG):
 
-You can check the communication with a device by launching **Interactive IO** and click on *Send&Read* button
+You can check the communication with a device by launching **Interactive IO** and click on *Send&Read* button.
 ![IDN? chceck](https://github.com/enhamer/enhamer/wiki/Install/_img/Keysight_connection_IDN.PNG) 
 
 
-If everything works fine, copy the VISA address of your device. You will need it to run the *Test Script* in the next step.
+When everything works fine, copy the VISA address of your device. You will need it to run the *Test Script* in the next step.
 
 > In the above example with a USB connection it is:
 > + USB0::0x2A8D::0x0396::CN59047589::0::INSTR
