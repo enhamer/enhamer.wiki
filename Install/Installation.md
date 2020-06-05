@@ -170,4 +170,4 @@ If everything works fine, copy the VISA address of your device. You will need it
 
 # Run Test Script
 Now you're ready to test ENHAMER on your machine.
-Go to [**Quick Start**](https://github.com/enhamer/enhamer/wiki/Installation/Quick_Start) section.
+Go to [**Quick Start**](https://github.com/enhamer/enhamer/wiki/Quick_Start) section.

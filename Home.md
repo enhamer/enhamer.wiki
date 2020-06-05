@@ -32,8 +32,8 @@ Please find some helpful user tips and additional information in the following p
 
 
 Software:
-1. [Installation Guide](https://github.com/enhamer/enhamer/wiki/Installation/Install)
-1. [Quick Start](https://github.com/enhamer/enhamer/wiki/Installation/Quick_Start)
+1. [Installation Guide](https://github.com/enhamer/enhamer/wiki/Installation)
+1. [Quick Start](https://github.com/enhamer/enhamer/wiki/Quick_Start)
 
 Hardware:
 1. Accelerometer: 

@@ -27,7 +27,7 @@
 
 # Quick Start
 After successful configuration of VISA backend and ENHAMER installation described in previous section
-*Installation* you can run a basic script to test your configuration.
+[**Installation Guide**](https://github.com/enhamer/enhamer/wiki/Installation) you can run a basic script to test your configuration.
 
 # Spyder IDE Project
 Launch Spyder IDE. For easier use I'd recommend working with ENHAMER scripts organised as a *Project*.
@@ -61,7 +61,7 @@ i.e. *USB0::0x2A8D::0x0396::CN59047589::0::INSTR*
 
 If this goes smoothly with no errors, you should see the console output similar to shown below.
 
-> Note, the identity of your device should be a name, make and model of your instrument and this should be identical to the value you received previously from [Keysight **Interactive IO**](Quick_Start.md).
+> Note, the identity of your device should be a name, make and model of your instrument and this should be identical to the value you received previously from [Keysight **Interactive IO**](https://github.com/enhamer/enhamer/wiki/Installation#instrumentation-connection).
 
 ![Spyder Test communication](https://github.com/enhamer/enhamer/wiki/Install/_img/Spyder-edit_Test-IDN.PNG)
 
